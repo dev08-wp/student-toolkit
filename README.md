@@ -7,7 +7,7 @@ Free mini tools for students, built by a team of 4 beginners with HTML, CSS and 
 | Person | Tool 1 | Tool 2 | Tool 3 |
 |---|---|---|---|
 | Dev | CGPA calculator | Expense splitter | Quiz app |
-| Member 2 | Attendance calculator | Pomodoro timer | Notes app |
+| Nancy | Attendance calculator | Pomodoro timer | Notes app |
 | Member 3 | Unit converter | To-do list | Password generator |
 | Member 4 | Age calculator | Stopwatch | Flashcards |
 
